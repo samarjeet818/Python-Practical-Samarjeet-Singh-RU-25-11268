@@ -1,0 +1,21 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price
+O1001,2026-11-01,North,Electronics,Headphones,2.0,1800.0
+O1002,2026-11-02,South,Stationery,Notebook,10.0,60.0
+O1003,2026-11-03,East,Electronics,Keyboard,3.0,1200.0
+O1004,2026-11-04,West,Furniture,Chair,1.0,4500.0
+O1005,2026-11-05,North,Stationery,Pen Set,,150.0
+O1006,2026-11-06,South,Electronics,Mouse,4.0,
+O1007,2026-11-07,East,Furniture,Desk,1.0,8500.0
+O1008,2026-11-08,West,Stationery,Folder,8.0,45.0
+O1009,2026-11-09,North,Electronics,Monitor,2.0,9200.0
+O1010,2026-11-10,South,Furniture,Lamp,3.0,900.0
+O1011,2026-11-11,East,Stationery,Notebook,12.0,60.0
+O1012,2026-11-12,West,Electronics,Webcam,2.0,2400.0
+O1013,2026-11-13,North,Furniture,Shelf,1.0,5200.0
+O1014,2026-11-14,South,Stationery,Pen Set,5.0,150.0
+O1015,2026-11-15,East,Electronics,Headphones,1.0,1800.0
+O1016,2026-11-16,West,Furniture,Chair,2.0,4500.0
+O1017,2026-11-17,,Stationery,Marker,6.0,80.0
+O1018,2026-11-18,North,,USB Cable,7.0,250.0
+O1002,2026-11-02,South,Stationery,Notebook,10.0,60.0
+O1009,2026-11-09,North,Electronics,Monitor,2.0,9200.0
